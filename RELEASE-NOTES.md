@@ -1,5 +1,25 @@
 # Release notes
 
+## Remote Help Me v1.6 (versionCode 31)
+
+- Tappable help link for WhatsApp, text and email: the helper sends
+  `https://imtherealmark.github.io/remote-help-me/allow.html`. The simple
+  page has one huge **Open help app** button for family who cannot find
+  the app. Tapping it opens the big Allow remote help screen only.
+- The page and links are not keys: no code, name, contact ID or secret,
+  no forms or tracking on the page, and the app does not fetch the page.
+  Opening the link starts no listening, sharing or connection. All
+  approvals remain: Allow, approve the helper, Android Share-screen
+  consent, and separate Enable control.
+- App name choice now changes the title at the top of the start screen
+  straight away, as well as the home-screen name. Same app, icon and
+  saved people.
+- No new permission or background work. Help sessions remain same-Wi-Fi
+  only, with no session server or account.
+
+APK: Remote-Help-Me.apk, 19376094 bytes,
+SHA-256 f8723eb65d8df2e369a7cc3aae7c9007242ca5e21e4a4bf39dca5a13017aace9
+
 ## Remote Help Me v1.4 (versionCode 28)
 
 - Bulk uninstall in Tools: controller ticks up to 20 removable apps,

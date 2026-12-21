@@ -2,7 +2,7 @@
 
 Simple, private remote help for family on the same Wi-Fi.
 
-> **Family help with approval every time.** Same Wi-Fi only, no server, no account, no cost. They approve help, approve screen sharing, and separately enable control.
+> **Family help with approval every time.** Same Wi-Fi only, no help-session server, no account, no cost. They approve help, approve screen sharing, and separately enable control.
 
 ## Download
 
@@ -32,12 +32,18 @@ QR codes, local addresses and installed-app names are hidden or cropped out.
 
 ## Privacy
 
-Same Wi-Fi only. No server, account or outside connection. History stays on the phone, counts only.
+The help connection is same Wi-Fi only, with no account or help-session
+server. History stays on the phone, counts only. The optional tap-to-open
+message uses a simple static web page so message apps make the link
+tappable; the page contains no code or secret, has no forms or tracking,
+and the app itself does not fetch it.
 
 ## Safety model
 
 
-- Same Wi-Fi only; no server, STUN/TURN or outside connection.
+- Help sessions are same Wi-Fi only; no session server, STUN/TURN or
+  outside connection. The optional static help-link page only opens the
+  app and carries no code, contact ID or secret.
 - Per-session approval + Android Share-screen consent, every time.
 - Trusted contacts are identity-checked by device key; unknown
   requesters get a red Security Check with NO first.
@@ -70,19 +76,27 @@ Same Wi-Fi only. No server, account or outside connection. History stays on the 
 - Bulk uninstall: tick up to 20 apps, host approves the list, Android asks
   for each app one by one. No silent removal; system, banking and
   protected apps are excluded.
-- Home-screen name choice in Settings: Remote Help Me or Mark Help Me
-  (same app, icon and saved people; launcher may take a moment to refresh)
+- App name choice in Settings: Remote Help Me or Mark Help Me
+  (same app, icon and saved people; the title at the top of the app changes
+  straight away, launcher may take a moment to refresh)
+- Tap-to-open help link: helper can send
+  `https://imtherealmark.github.io/remote-help-me/allow.html` in WhatsApp,
+  text or email. The simple page has one huge **Open help app** button,
+  which opens the big Allow remote help screen only. It carries no code or
+  secret, has no forms or tracking, starts no connection, and skips no
+  approval: the family member still taps Allow, approves the helper,
+  approves Android screen sharing, and separately enables control.
 
 ## Why choose Remote Help Me?
 
 
 Remote Help Me is made for one job: helping family on the same Wi-Fi,
-with no server, no account and no cost.
+with no help-session server, no account and no cost.
 
 Compared with AnyDesk, TeamViewer QuickSupport, BIG Remote Help and
 TwinFlow:
 
-- **No server or account:** connection stays on your home Wi-Fi.
+- **No session server or account:** connection stays on your home Wi-Fi.
   There is no monthly fee and no outside service to sign up for.
 - **Approval every time:** they must allow help, allow screen sharing,
   and separately enable remote control. Nothing starts silently.
@@ -161,12 +175,12 @@ Never commit keystores or passwords.
 ## Release APK
 
 
-`Remote-Help-Me.apk` — 19,326,942 bytes
+`Remote-Help-Me.apk` — 19,376,094 bytes
 
 SHA-256:
-`12ac8cddb27b819742e462ffbaeab6836a1d6620f3974bbf7b8a3099a1e716fa`
+`f8723eb65d8df2e369a7cc3aae7c9007242ca5e21e4a4bf39dca5a13017aace9`
 
-Final filename carries no version number; internal versionCode 28.
+Final filename carries no version number; internal versionCode 31.
 
 ## Licence
 

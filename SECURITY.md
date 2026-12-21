@@ -7,7 +7,9 @@ not open public issues with exploit details.
 
 Design rules that must not regress:
 
-- Same Wi-Fi only; no server or outside endpoints.
+- Help sessions are same Wi-Fi only; no session server or outside
+  session endpoints. The optional static help-link page carries no code
+  or secret, has no forms/tracking, and is not fetched by the app.
 - Approval + Share-screen consent every session; control separate.
 - Unknown requesters: Security Check, NO first.
 - Banking pause clears/blocks control, highlights and messages.
