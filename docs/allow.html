@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Open Remote Help Me</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; background: #101827; color: #fff; }
+    main { width: min(100%, 42rem); margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+    h1 { font-size: clamp(2.4rem, 10vw, 4rem); line-height: 1.05; margin: 1rem 0; }
+    p { font-size: clamp(1.25rem, 5vw, 1.6rem); line-height: 1.45; }
+    .warning { background: #fff3cd; color: #352600; border-radius: 1rem; padding: 1rem 1.25rem; font-weight: 700; }
+    .open { display: flex; align-items: center; justify-content: center; min-height: 8rem; margin: 2rem 0 1rem; padding: 1.5rem; border-radius: 1.5rem; background: #22c55e; color: #04150a; font-size: clamp(2rem, 9vw, 3.2rem); font-weight: 900; line-height: 1.1; text-align: center; text-decoration: none; box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 35%); }
+    .open:focus-visible, .fallback:focus-visible { outline: 0.35rem solid #fff; outline-offset: 0.3rem; }
+    .fallback { display: block; margin-top: 1.5rem; padding: 1.25rem; border: 0.15rem solid #cbd5e1; border-radius: 1rem; color: #fff; font-size: 1.35rem; font-weight: 800; text-align: center; text-decoration: none; }
+    .small { color: #dbeafe; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Open the help app</h1>
+    <p class="warning">Only continue if family you know asked you to.</p>
+    <p>Tap the big green button. Then tap <strong>Allow remote help</strong> in the app.</p>
+    <a class="open" href="remotehelpme://allow">Open help app</a>
+    <p><strong>Nothing is shared yet.</strong> You approve the person first. Android asks again before your screen is shared. Tap-and-swipe control is switched on separately.</p>
+    <p>Both phones must be on the same Wi-Fi.</p>
+    <p class="small">If the button does nothing, the app may not be installed yet, or your browser may have blocked it. You can get the app from GitHub:</p>
+    <a class="fallback" href="https://github.com/ImTheRealMark/remote-help-me/releases/latest">Get Remote Help Me</a>
+    <p class="small">This page has no forms or tracking and asks for no personal details. The link contains no code or secret.</p>
+  </main>
+</body>
+</html>
