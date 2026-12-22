@@ -1,5 +1,31 @@
 # Release notes
 
+Optional help-request notifications for family who cannot find the app.
+
+## What is new
+
+- **Listen for help requests** in Settings on the family phone. It is **off by default**: off means no listener service and no extra battery use.
+- When turned on, a trusted helper on the same Wi-Fi can tap **Request help — notify [name]** on the contact card. The family phone shows **Accept / Decline**.
+- **Accept only opens the Allow screen.** Nothing is shared until family taps Allow, approves the helper, approves Android screen sharing, and separately enables control.
+- Battery warning is shown before turning it on. While on, it uses some battery listening on Wi-Fi and shows a small ongoing notification with **Turn off**.
+- Same Wi-Fi only. No push server, account or internet route. Only saved trusted contacts can request; requests are authenticated, expire after 90 seconds, cannot be replayed, and are rate-limited.
+- Tap-to-open help link and app-name choice from v1.6 remain.
+- New foreground-service type permission is only for this optional listener. No microphone, location, contacts, SMS or broad storage permission.
+
+## Simple test
+
+1. Install v1.7 on both phones and join the same Wi-Fi.
+2. Family phone: **Settings → Listen for help requests → Turn on**. Allow notifications.
+3. Close the app on the family phone.
+4. Helper phone: open the family contact card and tap **Request help — notify [name]**.
+5. Family taps **Accept**, then **Allow remote help**, approves the helper and Android screen sharing.
+6. Turn listening off in Settings or from the ongoing notification to stop extra battery use.
+
+After a phone restart, open the app once so listening can restart.
+
+APK: `Remote-Help-Me.apk`, 19392478 bytes
+SHA-256: `62f30f84c6c190a0ec1f3a8b5047d989ff4d61f224ada1b73a33c1f24ccd6e59`
+
 ## Remote Help Me v1.6 (versionCode 31)
 
 - Tappable help link for WhatsApp, text and email: the helper sends
